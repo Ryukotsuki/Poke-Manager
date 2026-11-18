@@ -148,7 +148,7 @@ If Poke Manager helps you, a star on GitHub goes a long way.
 - ⭐ Star the repository
 - 🐛 Report bugs through [Issues](https://github.com/Ryukotsuki/Poke-Manager/issues)
 - 💡 Suggest improvements or new features
-- 💸 [Donate via PayPal](https://paypal.me/Ryukotsuki?country.x=US&locale.x=en_US)
+- 💸 [Donate via PayPal](https://www.paypal.com/paypalme/Ryukotsuki)
 
 ### 💬 Community
 
