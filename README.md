@@ -1,173 +1,87 @@
 <p align="center">
-  <img src="https://github.com/Ryukotsuki/Poke-Manager/assets/50199421/0dce132b-8882-4ca0-9719-43e03903c6e9" alt="Poke Manager logo" width="520" />
+  <img src="https://github.com/Ryukotsuki/Poke-Manager/assets/50199421/0dce132b-8882-4ca0-9719-43e03903c6e9" alt="PokeManager logo" width="520" />
 </p>
 
-<h1 align="center">✨ Poke Manager ✨</h1>
+<h1 align="center">✨ PokeManager ✨</h1>
 
 <p align="center">
-  A desktop utility for launching PokeMMO, managing mods, installing ReShade, customizing archetype, and add-on cleanup easier.
-</p>
-<p align="center">
-  🖥️ Windows • 💻 macOS • 💻 Linux
-</p>  
-
-<p align="center">
-  <a href="https://github.com/Ryukotsuki/Poke-Manager/releases"><img src="https://img.shields.io/github/v/release/Ryukotsuki/Poke-Manager?style=for-the-badge&label=Latest%20Release" alt="Latest release"></a>
-  <a href="https://github.com/Ryukotsuki/Poke-Manager/releases"><img src="https://img.shields.io/github/downloads/Ryukotsuki/Poke-Manager/total?style=for-the-badge" alt="Downloads"></a>
-  <a href="https://github.com/Ryukotsuki/Poke-Manager/stargazers"><img src="https://img.shields.io/github/stars/Ryukotsuki/Poke-Manager.svg?style=for-the-badge" alt="Stars"></a>
-  <a href="https://github.com/Ryukotsuki/Poke-Manager/issues"><img src="https://img.shields.io/github/issues/Ryukotsuki/Poke-Manager.svg?style=for-the-badge" alt="Issues"></a>
+  Launch PokeMMO, manage your mods, and make the game look the way you want.
 </p>
 
----
+<p align="center">
+  <strong>🖥️ Windows · 🍎 macOS · 🐧 Linux</strong>
+</p>
 
-## ✨ Features
+<p align="center">
+  <a href="https://github.com/Ryukotsuki/Poke-Manager/releases/latest"><img src="https://img.shields.io/github/v/release/Ryukotsuki/Poke-Manager?style=for-the-badge&amp;label=Download&amp;color=2b6bc4" alt="Download the latest release" /></a>
+  <a href="https://github.com/Ryukotsuki/Poke-Manager/releases"><img src="https://img.shields.io/github/downloads/Ryukotsuki/Poke-Manager/total?style=for-the-badge" alt="Total downloads" /></a>
+  <a href="https://github.com/Ryukotsuki/Poke-Manager/stargazers"><img src="https://img.shields.io/github/stars/Ryukotsuki/Poke-Manager.svg?style=for-the-badge" alt="Stars" /></a>
+  <a href="https://github.com/Ryukotsuki/Poke-Manager/issues"><img src="https://img.shields.io/github/issues/Ryukotsuki/Poke-Manager.svg?style=for-the-badge" alt="Issues" /></a>
+</p>
 
-- 🖥️ **One-Click PokeMMO Launcher**  
-  Start PokeMMO directly from the manager.
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#what-you-can-do">Features</a> ·
+  <a href="#preview">Preview</a> ·
+  <a href="https://discord.gg/HdfjKbPNc9">Discord</a>
+</p>
 
-- 🔳 **True Borderless Mode**  
-  Launch PokeMMO in true borderless mode for a seamless fullscreen experience.
-
-- 🌐 **Mod Browser and Download Center**  
-  Download themes, strings, mods, ReShade presets, and other gameplay enhancements from inside the app.
-
-- 🎨 **ReShade Support**  
-  Install and manage ReShade files for a more vibrant PokeMMO visual experience.
-
-- 🧩 **Archetype Theme Tools**  
-  Install Archetype Theme, update theme revisions, customize colors, and manage presets.
-
-- 🗂️ **Manager Utilities**  
-  Remove installed mods, clean up ReShade files, and manage common PokeMMO add-on folders.
-
-- 📰 **Community and Forum Links**  
-  Access useful PokeMMO links and resources through the built-in community tools.
-
-- 🔄 **Automatic Updates**  
-  Checks GitHub for new Poke Manager releases and automatically installs them.
-
-- 🛡️ **Error Logging**  
-  Captures errors in local logs to make troubleshooting easier.
-
----
+<a name="preview"></a>
 
 ## 📸 Preview
 
+<img width="1345" height="935" alt="PokeManager" src="https://github.com/user-attachments/assets/648a5c92-4e3b-4dae-ad74-8e50f2596def" />
+
 <p align="center">
-  <img width="1200" height="875" alt="Poke Manager" src="https://github.com/user-attachments/assets/fa81d29a-895e-4327-b493-33c4138e60a9" />
+  <img src="https://github.com/user-attachments/assets/10a36eab-b910-4382-bf18-08ecb6e19a32" alt="ReShade comparison in PokeMMO" width="960" />
 </p>
 
-<p align="center">
-  <img width="1200" height="735" alt="Mod Browser" src="https://github.com/user-attachments/assets/c4b3f020-e11a-4e7c-919a-54f698795f9b" />
+<a name="quick-start"></a>
 
-<p align="center">
-  <img width="1200" height="735" alt="Mod Browser2" src="https://github.com/user-attachments/assets/3b4a8cf7-4b15-4ef4-a318-d1d5fdf91b7d" />
-</p>
+## 🚀 Quick start
 
-<p align="center">
-  <img width="1200" height="715" alt="Manager" src="https://github.com/user-attachments/assets/9ff21a37-42ba-46de-926b-5893e5157ab8" />
-</p>
+Open the [latest PokeManager release](https://github.com/Ryukotsuki/Poke-Manager/releases/latest) and download the ZIP for your platform under **Assets**.
 
-<p align="center">
-  <img width="1200" height="875" alt="Archetype Theme Customizer" src="https://github.com/user-attachments/assets/73bf028e-fb37-4f01-8afe-a2c10d91fe35" />
-</p>
+| Platform | File to download | How to open it |
+| --- | --- | --- |
+| Windows | `PokeManager-windows.zip` | Extract the ZIP and run `PokeManager.exe` from the extracted folder. |
+| macOS · Apple silicon (M-series) | `PokeManager-macos-arm64.zip` | Extract the ZIP, move `PokeManager.app` to **Applications**, and open it from Finder. |
+| macOS · Intel | `PokeManager-macos-intel.zip` | Extract the ZIP, move `PokeManager.app` to **Applications**, and open it from Finder. |
+| Linux | `PokeManager-linux.zip` | Extract the ZIP and open `PokeManager.desktop` or run `./PokeManager` from the extracted folder. |
 
-<p align="center">
-  <img width="1200" height="875" alt="Preset Manager" src="https://github.com/user-attachments/assets/b1db11a2-89f2-4cb1-b66e-310be7730333" />
-</p>
+On first launch, select the folder containing your **PokeMMO launcher**. PokeManager can live in its own folder. To change the game folder later, open **Settings**.
 
-<p align="center">
-  <img width="1920" height="2160" alt="ReShade comparison" src="https://github.com/user-attachments/assets/10a36eab-b910-4382-bf18-08ecb6e19a32" />
-</p>
+<a name="what-you-can-do"></a>
 
----
+## ✨ Features
 
-## 🚀 Getting Started
+- 🎮 **Launch the game.** Start PokeMMO in Normal or True Borderless mode. Windows supports automatic window placement on your chosen monitor.
+- 🌐 **Find and install mods.** Browse community sprites, themes, music, and strings. Choose a style or download when the listing offers options.
+- 🗂️ **Manage installed mods.** See what’s in your PokeMMO mods folder, enable or disable mods, and remove files you no longer use.
+- 🧩 **Customize Archetype.** Install or update the Archetype Theme, change colors and icons, customize login backgrounds, and save presets.
+- 🎨 **Manage ReShade on Windows.** Install, update, or remove ReShade from its own tab.
+- 📰 **Find community tools.** Open web tools, download tools and patch files, or read PokeMMO forum posts from the app.
 
-### ⬇️ Download
+## 📦 Install Mods
 
-Download the latest release from the [Releases page](https://github.com/Ryukotsuki/Poke-Manager/releases).
+1. Open **Mods → Browse Mods** and find a mod you want to try.
+2. Choose a style or download if the card offers one, then click **Install**.
+3. To choose what loads in-game, close PokeMMO and open **Mods → Installed Mods**. Make your selections, click **Apply Changes**, and relaunch the game.
 
-### 📂 Recommended Setup
+## 🛠️ For Mod Creators
 
-1. Extract the release.
-2. Keep the extracted **PokeManager** folder wherever you want the app installed. On macOS, move `PokeManager.app` to your **Applications** folder.
-3. Create a desktop shortcut if you want quick access.
-4. Run the platform build: `PokeManager.exe` on Windows, `PokeManager.desktop` or `PokeManager` on Linux, or `PokeManager.app` on macOS.
-5. Select your main **PokeMMO** folder when prompted.
+Use **Mods → Publish Mod** to add your listing, download links, and artwork. The **Review** step previews the card players will see. After you submit, use **Submissions** to check its status and open **Review History** for moderator feedback. Use **My Mods → Update Mod** to submit a new version of an existing release.
 
----
+## 💖 Help & Support
 
-## 🧭 Common Workflows
-
-### Launch PokeMMO
-
-- Use **Start PokeMMO** for a normal launch.
-- Use true borderless mode for a borderless fullscreen-style experience.
-
-### Install Mods or Themes
-
-1. Open **Mod Browser**.
-2. Pick a category such as themes, strings, mods, or ReShade.
-3. Select an item.
-4. Click **Download Selected**.
-5. Follow any prompts shown by the app.
-
-### Manage Installed Files
-
-1. Open **Manager**.
-2. Choose a cleanup or management action.
-3. Remove ReShade, delete selected mods, update Archetype Theme revision, or open the Archetype Theme Customizer.
-
-### Customize Archetype Theme
-
-1. Install Archetype Theme from the Mod Browser.
-2. Open **Manager**.
-3. Launch **Archetype Theme Customizer**.
-4. Edit colors manually or apply a saved preset.
-5. Press `Ctrl + F5` in PokeMMO if the game is already running.
-
----
-
-## 📝 Notes
-
-- 🖥️ **Platform support**: Core launching, mod management, downloads, and update checks support Windows, macOS, and Linux. Windows still has the most complete true-borderless window manipulation.
-- 📁 **Install location**: Poke Manager no longer needs to be inside your PokeMMO folder. The selected PokeMMO path is saved in `Runtime/settings.json`.
-- 🐧 **Linux icon note**: Linux file managers usually cannot show a custom icon on a raw executable file. Poke Manager auto-installs a user app-menu launcher on first packaged launch. You can still use `PokeManager.desktop` or `Install Linux Launcher.sh` manually if needed.
-- 🍎 **macOS launch note**: Move `PokeManager.app` to **Applications**, then open it from Finder or run `open /Applications/PokeManager.app`. A `.app` is a bundle directory, not a terminal executable.
-- 🔤 **Strings**: Strings are limited to English, and only one strings package should be used at a time.
-- 🎮 **Game state**: Some actions may ask you to close PokeMMO before installing or removing files.
-- 🛠️ **Troubleshooting**: Check `Runtime/logs` if something fails.
-
----
-
-## 💖 Support
-
-If Poke Manager helps you, a star on GitHub goes a long way.
-
-- ⭐ Star the repository
-- 🐛 Report bugs through [Issues](https://github.com/Ryukotsuki/Poke-Manager/issues)
-- 💡 Suggest improvements or new features
-- 💸 [Donate via PayPal](https://www.paypal.com/paypalme/Ryukotsuki)
-
-### 💬 Community
-
-Have questions, feedback, or want to share your setup? Join the Discord:
+- 💬 **Ask a question or share your setup** on [Discord](https://discord.gg/HdfjKbPNc9) or in the [PokeManager forum thread](https://forums.pokemmo.com/index.php?/topic/174159-ryukotsukis-poke-manager/).
+- 🐛 **Report a bug** on [GitHub Issues](https://github.com/Ryukotsuki/Poke-Manager/issues). Include your platform, PokeManager version, and steps to reproduce the problem. The app writes local logs to `Runtime/logs`.
+- ⭐ **Support the project** by [starring it on GitHub](https://github.com/Ryukotsuki/Poke-Manager), [donating via PayPal](https://www.paypal.com/paypalme/Ryukotsuki), or sending an in-game donation to **Ryukotsuki**.
 
 <p align="center">
   <a href="https://discord.gg/HdfjKbPNc9">
-    <img src="https://github.com/user-attachments/assets/09fb5822-5e82-431b-b9cc-bbd4111ba48b" alt="Join Discord" />
+    <img src="https://github.com/user-attachments/assets/09fb5822-5e82-431b-b9cc-bbd4111ba48b" alt="Join the PokeManager Discord" />
   </a>
 </p>
 
----
-
-## 📜 Disclaimer
-
-Poke Manager is an independent fan-made utility. It is not affiliated with, endorsed by, or officially connected to [PokeMMO](https://pokemmo.com/) or its developers.
-
----
-
-<p align="center">
-  Built to make PokeMMO setup, launching, and customization easier. ✨
-</p>
+*PokeManager is an independent fan project with no official affiliation with PokeMMO or its developers.*
