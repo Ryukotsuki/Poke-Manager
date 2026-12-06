@@ -30,7 +30,7 @@
 
 ## 📸 Preview
 
-<img width="1345" height="935" alt="PokeManager" src="https://github.com/user-attachments/assets/648a5c92-4e3b-4dae-ad74-8e50f2596def" />
+<img width="1345" height="935" alt="PokeManager" src="https://github.com/user-attachments/assets/2b744e2b-af05-4949-90d7-b1767730ef5a" />
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/10a36eab-b910-4382-bf18-08ecb6e19a32" alt="ReShade comparison in PokeMMO" width="960" />
